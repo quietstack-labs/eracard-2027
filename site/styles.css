@@ -851,3 +851,30 @@ body::before {
     align-items: stretch;
   }
 }
+
+.kit-preview {
+  margin: 12px 0 16px;
+  border: 1px solid rgba(30, 27, 24, 0.18);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.65);
+  padding: 10px 12px;
+  text-align: left;
+}
+.kit-preview summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.86rem;
+}
+.kit-manifest {
+  margin: 8px 0 8px;
+  font-size: 0.8rem;
+  opacity: 0.85;
+}
+.kit-excerpts {
+  margin: 0;
+  padding-left: 16px;
+  font-size: 0.8rem;
+  line-height: 1.48;
+}
+.kit-excerpts li { margin-bottom: 6px; }
+.kit-ko { opacity: 0.78; font-size: 0.78rem; }

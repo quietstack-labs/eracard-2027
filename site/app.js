@@ -591,7 +591,20 @@ function exportPoster(format) {
 document.querySelectorAll(".lang-btn").forEach((btn) => {
   btn.addEventListener("click", () => {
     lang = btn.dataset.lang;
-    renderStaticCopy();
+    
+$("shareThreadsBtn")?.addEventListener("click", () => {
+  if (!lastResult) runDecode(true);
+  const arch = lastResult.archetype;
+  const duoUrl = `${CONFIG.siteUrl}?duo=${encodeDuoPayload(lastResult)}`;
+  const name = lang === "ko" ? arch.nameKo : arch.nameEn;
+  const text = lang === "ko"
+    ? `내 2027 메인 캐릭터 Era: ${name} ✨ 30초 무료 진단 + 듀오 시너지 비교:`
+    : `My 2027 Main Character Era: ${name} ✨ Free 30s decode + Duo Era synergy test:`;
+  const intent = `https://www.threads.net/intent/post?text=${encodeURIComponent(text + "\n" + duoUrl)}`;
+  window.open(intent, "_blank", "noopener");
+});
+
+renderStaticCopy();
   });
 });
 
