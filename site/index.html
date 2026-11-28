@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EraCard 2027 — 2026 Life Wrapped & 2027 Main Character Era Decoder</title>
+  <meta name="description" content="Generate your 2026 Life Wrapped & 2027 Main Character Era poster in 35 seconds. 8 rare archetypes, 2-person Duo Era chemistry link, and instant 9:16 Story / 16:9 Feed PNG export. 100% client-side, zero login." />
+  <meta property="og:title" content="EraCard 2027 — 2026 Life Wrapped & 2027 Era Decoder" />
+  <meta property="og:description" content="Get your 2026 Survival Grade, 2027 Main Character Era archetype, and 2-person Duo Era challenge card in 35 seconds." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://quietstack-labs.github.io/eracard-2027/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;700&family=Noto+Sans+KR:wght@400;600;700&family=Noto+Serif+KR:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="masthead-left">
+        <span class="issue-stamp">ERACARD 2027</span>
+        <span class="edition-meta" id="editionMeta">VOL. 26→27 · ANNUAL LIFE WRAPPED</span>
+      </div>
+      <div class="masthead-right">
+        <a class="cyber-pill" id="topOfferLink" href="https://playmaster72.gumroad.com/l/planner-2027?offer_code=CYBER40" target="_blank" rel="noopener">CYBER40 · 40% OFF</a>
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="ko">한국어</button>
+        </div>
+      </div>
+    </header>
+
+    <div id="duoBanner" class="duo-banner hidden">
+      <div>
+        <div class="duo-badge" id="duoBannerBadge">2027 DUO ERA CHALLENGE</div>
+        <div class="duo-banner-text" id="duoBannerText"></div>
+      </div>
+    </div>
+
+    <section class="hero">
+      <div>
+        <div class="hero-kicker" id="heroKicker">2026 YEAR-END WRAPPED · ZERO LOGIN · 35 SECONDS</div>
+        <h1 id="heroTitle">Your 2026 Life Wrapped.<br/>Your 2027 Main Character Era.</h1>
+        <p class="hero-sub" id="heroSub">
+          Spotify wraps your playlists. EraCard wraps your actual momentum — decoding your 2026 Survival Grade, 2027 Era Archetype, ruthless Q1 cut, and shareable 9:16 Story &amp; 16:9 X poster.
+        </p>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-row">
+          <span class="stat-label" id="stat1Label">ARCHETYPES</span>
+          <span class="stat-val">08 RARE ERAS</span>
+        </div>
+        <div class="stat-row">
+          <span class="stat-label" id="stat2Label">EXPORT FORMATS</span>
+          <span class="stat-val">9:16 + 16:9 PNG</span>
+        </div>
+        <div class="stat-row">
+          <span class="stat-label" id="stat3Label">PRIVACY</span>
+          <span class="stat-val" id="stat3Val">100% ON-DEVICE</span>
+        </div>
+        <button type="button" class="sample-trigger" id="sampleBtn">PREVIEW SAMPLE CARD →</button>
+      </div>
+    </section>
+
+    <main class="workspace">
+      <!-- Left: 8-Question Editorial Diagnostic -->
+      <section class="folio" aria-label="2026 Wrapped Diagnostic">
+        <div class="meta-strip">
+          <div class="field">
+            <label for="monikerInput" id="monikerLabel">CARD HANDLE / INITIALS (OPTIONAL)</label>
+            <input id="monikerInput" type="text" maxlength="22" placeholder="@yourhandle or M.K." autocomplete="off" />
+          </div>
+          <div class="field">
+            <label for="wordInput" id="wordLabel">2027 ONE-WORD VOW (OPTIONAL)</label>
+            <input id="wordInput" type="text" maxlength="18" placeholder="AUTONOMY / 주권" autocomplete="off" />
+          </div>
+        </div>
+
+        <div id="questionsContainer" class="folio"></div>
+
+        <div class="decode-bar">
+          <div class="progress-copy" id="progressCopy">0 / 8 ANSWERED</div>
+          <button type="button" class="btn-primary" id="decodeBtn" disabled>PRINT MY 2027 ERA CARD →</button>
+        </div>
+      </section>
+
+      <!-- Right: Live Archival Era Ticket & Immediate Monetization Shelf -->
+      <aside class="ticket-col">
+        <div class="ticket" id="ticketBox">
+          <div class="ticket-top">
+            <span id="ticketSerial">SPECIMEN · VOL. 26→27</span>
+            <span id="ticketHandle">ANONYMOUS</span>
+          </div>
+
+          <div class="ticket-body">
+            <!-- Pre-decode live specimen -->
+            <div id="placeholderView" class="specimen-placeholder">
+              <div class="rarity-stamp" id="placeholderStamp">AWAITING 8 SIGNALS</div>
+              <h2 class="specimen-title" id="placeholderTitle">Answer 8 quick prompts to print your archival 2026 Wrapped &amp; 2027 Era Ticket.</h2>
+              <p class="era-tagline" id="placeholderSub">
+                Instant 9:16 Instagram Story PNG, 16:9 X Card PNG, and a 2-person Duo Era compare link — computed entirely inside your browser.
+              </p>
+              <div class="specimen-meter" aria-hidden="true">
+                <div class="specimen-fill" id="specimenFill"></div>
+              </div>
+            </div>
+
+            <!-- Decoded Era Card -->
+            <div id="resultView" class="hidden">
+              <div class="result-head">
+                <div>
+                  <span class="rarity-stamp" id="resRarity">ERA-01 · TOP 8%</span>
+                  <h2 class="era-name" id="resName">The Sovereign Architect</h2>
+                  <p class="era-tagline" id="resTagline">Private moves. Permanent leverage.</p>
+                </div>
+                <div class="grade-box">
+                  <div class="grade-label" id="resGradeLabel">2026 GRADE</div>
+                  <div class="grade-letter" id="resGrade">A+</div>
+                  <div class="grade-num" id="resScore">88/100</div>
+                </div>
+              </div>
+
+              <div class="axes-grid" id="axesGrid"></div>
+
+              <div class="receipt-block">
+                <div class="receipt-row">
+                  <span class="receipt-key" id="lblOutgrew">WHAT YOU OUTGREW IN 2026</span>
+                  <span class="receipt-val" id="resOutgrew"></span>
+                </div>
+                <div class="receipt-row">
+                  <span class="receipt-key" id="lblAdvantage">2027 UNFAIR ADVANTAGE</span>
+                  <span class="receipt-val" id="resAdvantage"></span>
+                </div>
+                <div class="receipt-row">
+                  <span class="receipt-key" id="lblCut">ONE RUTHLESS Q1 CUT</span>
+                  <span class="receipt-val" id="resCut"></span>
+                </div>
+                <div class="receipt-row">
+                  <span class="receipt-key" id="lblPeak">2027 BREAKTHROUGH WINDOW</span>
+                  <div><span class="peak-chip" id="resPeak">APRIL 2027</span></div>
+                </div>
+              </div>
+
+              <div id="duoResultBox" class="duo-result hidden">
+                <div class="duo-head">
+                  <span id="duoTierLabel">2027 POWER SYNDICATE</span>
+                  <span id="duoScoreLabel">94%</span>
+                </div>
+                <div class="receipt-val" id="duoNoteText"></div>
+              </div>
+
+              <div class="share-grid">
+                <button type="button" class="btn-outline" id="dlStoryBtn">↓ 9:16 STORY PNG</button>
+                <button type="button" class="btn-outline" id="dlFeedBtn">↓ 16:9 X / FEED PNG</button>
+                <button type="button" class="btn-outline" id="copyDuoBtn">⚡ COPY DUO CHALLENGE LINK</button>
+                <a class="btn-outline" id="shareXBtn" href="#" target="_blank" rel="noopener">↗ POST CARD TO X</a>
+              </div>
+              <div class="share-toast" id="shareToast" aria-live="polite"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Immediate Live Monetization Card (CYBER40) -->
+        <section class="upsell-card" aria-label="2027 Reset Playbook">
+          <div class="upsell-kicker" id="upsellKicker">CYBER WEEK · 40% OFF CODE CYBER40 AUTO-APPLIED</div>
+          <h3 class="upsell-title" id="upsellTitle">Lock In Your 2027 Era Before Jan 1</h3>
+          <p class="upsell-desc" id="upsellDesc">
+            A vibe card fades in 48 hours. Turn your decoded 2027 Era into numbers, boundaries, and a 90-day execution system with our verified printable &amp; Excel/Sheets kits.
+          </p>
+          <ul class="upsell-list" id="upsellBullets">
+            <li>18-page editorial audit &amp; 90-day reset playbook (PDF)</li>
+            <li>Auto-calculating 2027 Life, Money &amp; Habit trackers (XLSX/Sheets)</li>
+            <li>Instant digital download · Zero subscription · One-time payment</li>
+          </ul>
+          <a class="upsell-cta" id="primaryCta" href="https://playmaster72.gumroad.com/l/planner-2027?offer_code=CYBER40" target="_blank" rel="noopener">
+            GET YOUR RECOMMENDED 2027 KIT ($5.40 WITH CYBER40) →
+          </a>
+
+          <div class="companion-grid" id="companionGrid"></div>
+        </section>
+      </aside>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-title" id="footerTitle">MORE 2027 VIRAL DECODERS BY QUIETSTACK LABS</div>
+      <div class="cross-links" id="crossLinks"></div>
+      <div class="footer-note" id="footerNote">
+        EraCard 2027 runs 100% locally in your browser. Zero tracking cookies, zero account required, zero personal data stored.
+      </div>
+    </footer>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
