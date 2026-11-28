@@ -48,7 +48,7 @@ const COPY = {
     upsellTitle: "Lock In Your 2027 Era Before Jan 1",
     upsellDesc: "A vibe card fades in 48 hours. Turn your decoded 2027 Era into numbers, boundaries, and a 90-day execution system with our verified printable & Excel/Sheets kits.",
     footerTitle: "MORE 2027 VIRAL DECODERS BY QUIETSTACK LABS",
-    footerNote: "EraCard 2027 runs 100% locally in your browser. Zero tracking cookies, zero account required, zero personal data stored.",
+    footerNote: "EraCard calculates your result in your browser and uses cookieless usage analytics. No account required.",
   },
   ko: {
     editionMeta: "VOL. 26→27 · 2026 인생 연말결산",
@@ -90,7 +90,7 @@ const COPY = {
     upsellTitle: "1월 1일 전, 당신의 2027 에라를 시스템으로 고정하세요",
     upsellDesc: "결과 카드의 여운은 48시간이면 식습니다. 지금 바로 검증된 2027 플래너·운세·실행 키트로 숫자, 루틴, 현금흐름까지 고정하세요.",
     footerTitle: "QUIETSTACK LABS의 2027 바이럴 진단 시리즈",
-    footerNote: "EraCard 2027은 브라우저 내에서 100% 로컬 실행됩니다. 회원가입, 추적 쿠키, 개인정보 서버 전송이 전혀 없습니다.",
+    footerNote: "진단 결과는 브라우저에서 계산하며 사이트 이용 통계는 쿠키 없이 수집합니다. 회원가입은 필요 없습니다.",
   },
 };
 
@@ -299,6 +299,7 @@ function renderCompanions(res) {
     const a = document.createElement("a");
     a.className = "companion-link";
     a.href = b.url;
+    a.dataset.umamiEvent = "gumroad-click";
     a.target = "_blank";
     a.rel = "noopener";
     const star = k === recommendedKey ? "★ " : "";
