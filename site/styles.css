@@ -819,6 +819,8 @@ body::before {
   color: var(--ink-faint);
 }
 
+.footer-note a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
+
 .hidden {
   display: none !important;
 }
