@@ -5,8 +5,8 @@ export const CONFIG = {
   repoUrl: "https://github.com/quietstack-labs/eracard-2027",
   hubUrl: "https://quietstack-labs.github.io/",
   offerCode: "CYBER40",
-  // Flip kitLive to true once Gumroad cap unlocks at 2026-11-28 11:15 UTC (20:15 KST) and eracard-2027 is live
-  kitLive: false,
+  // Live on Gumroad (id bhnxov, /l/eracard-2027) since 2026-11-29
+  kitLive: true,
   dedicatedKitUrl: "https://playmaster72.gumroad.com/l/eracard-2027?offer_code=CYBER40",
   liveBundles: {
     planner: {
