@@ -7,35 +7,35 @@ export const CONFIG = {
   offerCode: "CYBER40",
   // Live on Gumroad (id bhnxov, /l/eracard-2027) since 2026-11-29
   kitLive: true,
-  dedicatedKitUrl: "https://playmaster72.gumroad.com/l/eracard-2027?offer_code=CYBER40",
+  dedicatedKitUrl: "https://quietstack-labs.github.io/eracard-2027/",
   liveBundles: {
     planner: {
       nameEn: "2027 Life & Money Planner (Excel/Sheets + PDF)",
       nameKo: "2027 라이프 & 머니 플래너 (엑셀·시트 + PDF)",
       price: "$9",
       salePrice: "$5.40",
-      url: "https://playmaster72.gumroad.com/l/planner-2027?offer_code=CYBER40",
+      url: "https://quietstack-labs.github.io/calendar-2027/",
     },
     fatecard: {
       nameEn: "FateCard 2027 — Monthly Love & Wealth Playbook",
       nameKo: "페이스카드 2027 — 월별 재물·연애 운세 플레이북",
       price: "$12",
       salePrice: "$7.20",
-      url: "https://playmaster72.gumroad.com/l/fatecard-2027?offer_code=CYBER40",
+      url: "https://fatecard-2027.pages.dev/",
     },
     lovecode: {
       nameEn: "LoveCode 2027 — Attachment & Chemistry Playbook",
       nameKo: "러브코드 2027 — 연애 궁합·애착 마스터 플레이북",
       price: "$9",
       salePrice: "$5.40",
-      url: "https://playmaster72.gumroad.com/l/lovecode-2027?offer_code=CYBER40",
+      url: "https://quietstack-labs.github.io/lovecode-2027/",
     },
     solopreneur: {
       nameEn: "Solopreneur OS Vault (24 Execution Templates)",
       nameKo: "솔로프리너 OS 볼트 (실행 템플릿 24종)",
       price: "$19",
       salePrice: "$11.40",
-      url: "https://playmaster72.gumroad.com/l/solopreneur-os-vault?offer_code=CYBER40",
+      url: "https://quietstack-labs.github.io/",
     },
   },
   crossTools: [
