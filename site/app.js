@@ -44,7 +44,6 @@ const COPY = {
     exportedPng: (fmt) => `${fmt} archival poster downloaded!`,
     duoBannerBadge: "2027 DUO ERA CHALLENGE RECEIVED",
     duoBannerText: (d) => `${d.moniker} (${d.archetype.nameEn}, 2026 Grade ${d.survivalGrade}) challenged you. Complete the 8 prompts to unlock your 2027 Duo Synergy.`,
-    upsellKicker: "CYBER WEEK · 40% OFF CODE CYBER40 AUTO-APPLIED",
     upsellTitle: "Lock In Your 2027 Era Before Jan 1",
     upsellDesc: "A vibe card fades in 48 hours. Turn your decoded 2027 Era into numbers, boundaries, and a 90-day execution system with our verified printable & Excel/Sheets kits.",
     footerTitle: "MORE 2027 VIRAL DECODERS BY QUIETSTACK LABS",
@@ -86,7 +85,6 @@ const COPY = {
     exportedPng: (fmt) => `${fmt} 아카이브 포스터가 저장되었습니다!`,
     duoBannerBadge: "2027 듀오 에라 챌린지 도착",
     duoBannerText: (d) => `${d.moniker}님 (${d.archetype.nameKo}, 2026 등급 ${d.survivalGrade})이 듀오 진단을 보냈습니다. 8문항을 완료해 2027 듀오 시너지를 확인하세요.`,
-    upsellKicker: "사이버 위크 · CYBER40 40% 할인 자동 적용",
     upsellTitle: "1월 1일 전, 당신의 2027 에라를 시스템으로 고정하세요",
     upsellDesc: "결과 카드의 여운은 48시간이면 식습니다. 지금 바로 검증된 2027 플래너·운세·실행 키트로 숫자, 루틴, 현금흐름까지 고정하세요.",
     footerTitle: "QUIETSTACK LABS의 2027 바이럴 진단 시리즈",
@@ -136,7 +134,6 @@ function renderStaticCopy() {
   $("dlFeedBtn").textContent = t.dlFeed;
   $("copyDuoBtn").textContent = t.copyDuo;
   $("shareXBtn").textContent = t.shareX;
-  $("upsellKicker").textContent = t.upsellKicker;
   $("upsellTitle").textContent = t.upsellTitle;
   $("upsellDesc").textContent = t.upsellDesc;
   $("footerTitle").textContent = t.footerTitle;
@@ -284,13 +281,13 @@ function renderCompanions(res) {
   if (CONFIG.kitLive) {
     primary.href = CONFIG.dedicatedKitUrl;
     primary.textContent = lang === "ko"
-      ? `ERACARD 2027 풀 리셋 키트 받기 ($7.20 · CYBER40 적용) →`
-      : `GET ERACARD 2027 FULL RESET KIT ($7.20 WITH CYBER40) →`;
+      ? `ERACARD 2027 풀 리셋 키트 받기 ($12) →`
+      : `GET ERACARD 2027 FULL RESET KIT ($12) →`;
   } else {
     primary.href = rec.url;
     primary.textContent = lang === "ko"
-      ? `내 에라 추천 키트 즉시 받기: ${rec.nameKo} (${rec.salePrice}) →`
-      : `GET YOUR MATCHED 2027 KIT: ${rec.nameEn} (${rec.salePrice}) →`;
+      ? `내 에라 추천 키트 즉시 받기: ${rec.nameKo} (${rec.price}) →`
+      : `GET YOUR MATCHED 2027 KIT: ${rec.nameEn} (${rec.price}) →`;
   }
 
   const grid = $("companionGrid");
@@ -305,7 +302,7 @@ function renderCompanions(res) {
     const star = k === recommendedKey ? "★ " : "";
     a.innerHTML = `
       <span>${star}${lang === "ko" ? b.nameKo : b.nameEn}</span>
-      <span class="price-tag">${b.salePrice} <s>${b.price}</s></span>
+      <span class="price-tag">${b.price}</span>
     `;
     grid.appendChild(a);
   }
